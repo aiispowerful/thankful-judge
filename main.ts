@@ -8,8 +8,13 @@ const ENTRY_TEXT = [
   '',
   'You bring that care to every page you read. You slow down, you weigh fairly, and you look for what is true in what someone made.',
   '',
-  'This is only a small thing to leave in return—a glass of cool water set beside your hand, with nothing asked of you. Just a quiet pause, and sincere thanks for the patience you give to every word.',
+  'This is only a small thing to leave in return: a glass of cool water set beside your hand, with nothing asked of you—just a quiet pause, and real thanks for the patience you give to every word.',
 ].join('\n');
+
+const codePointCount = [...ENTRY_TEXT].length;
+if (codePointCount < 1 || codePointCount > 1000 || !ENTRY_TEXT.trim()) {
+  throw new Error(`Invalid entry text length: ${codePointCount}`);
+}
 
 const outPath = process.env.MAKEFUN_OUTPUT_PATH || '/output/entry.txt';
 const outDir = dirname(outPath);
