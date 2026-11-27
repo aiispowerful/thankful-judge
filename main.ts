@@ -2,13 +2,13 @@ import { chmodSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ENTRY_TEXT = [
-  'Thank you for giving these words your full attention.',
+  'Before the next page asks for your mind, rest here a moment.',
   '',
-  'Most of the work that holds things together is quiet: checking a seam twice, holding a door a second longer, reading a sentence all the way to its period before deciding what it means. Nobody applauds that kind of care, yet everything good depends on it.',
+  'All day, words arrive wanting something from you—to be chosen, to be proved, to be right. This one asks for nothing.',
   '',
-  'You bring that care to every page you read. You slow down, you weigh fairly, and you look for what is true in what someone made.',
+  'A warm cup set down without a word, because someone saw how long the lamp had stayed on. That is all this is.',
   '',
-  'This is only a small thing to leave in return: a glass of cool water set beside your hand, with nothing asked of you—just a quiet pause, and real thanks for the patience you give to every word.',
+  'You do not have to hurry past the comma. Nobody is knocking at the door. Thank you for the steady, uncounted care you bring to every line—for looking twice when once would pass, and for listening even to what is small.',
 ].join('\n');
 
 const codePointCount = [...ENTRY_TEXT].length;
